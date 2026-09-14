@@ -1,5 +1,9 @@
 # HTML/CSS
 
+## Formatting
+
+- Use 2 space indentation.
+
 - Do not use inline styling.
 
 # JavaScript
