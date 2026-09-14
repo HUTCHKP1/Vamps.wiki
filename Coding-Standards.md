@@ -59,3 +59,7 @@ header h1 {
 
 - Use 2 space indentation for code blocks.
 
+## Importing
+
+Reference any needed .js script files in the document head and defer.
+
