@@ -6,7 +6,7 @@ Use CSS nesting e.g.
 
 ```css
 header {
-  font-family: monospace
+  font-family: monospace;
 
   h1 {
     color: green;
@@ -18,11 +18,11 @@ Instead of...
 
 ```css
 header {
-  font-family: monospace
+  font-family: monospace;
 }
 
 header h1 {
-  color: green
+  color: green;
 }
 ```
 
