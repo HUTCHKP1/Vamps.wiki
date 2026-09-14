@@ -12,8 +12,8 @@
 
 - Prefer referencing external stylesheets.
 
-- DO NOT USE THE 'IMPORTANT!' DIRECTIVE.
-- DO NOT USE INLINE STYLES.
+- **Do not use the !important rule.**
+- **Do not use inline styles.**
 
 ### CSS Nesting
 
