@@ -2,6 +2,8 @@
 
 ## Formatting
 
+- Use semantic HTML
+
 - Use 2 space indentation.
 
 - Do not use inline styling.
