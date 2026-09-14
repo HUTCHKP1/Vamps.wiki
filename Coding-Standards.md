@@ -2,6 +2,31 @@
 
 ## Formatting
 
+Use CSS nesting e.g.
+
+```css
+header {
+  font-family: monospace
+
+  h1 {
+    color: green;
+  }
+}
+```
+
+Instead of...
+
+```css
+header {
+  font-family: monospace
+}
+
+header,
+h1 {
+  color: green
+}
+```
+
 - Use semantic HTML
 
 - Use 2 space indentation.
