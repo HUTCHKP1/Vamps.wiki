@@ -61,5 +61,5 @@ header h1 {
 
 ## Importing
 
-Reference any needed .js script files in the document head and defer.
+- Reference any needed .js script files in the document head and defer.
 
