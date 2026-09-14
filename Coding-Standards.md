@@ -8,6 +8,13 @@
 
 ## CSS
 
+### Applying Styles to the DOM
+
+- Prefer referencing external stylesheets.
+
+- DO NOT USE THE 'IMPORTANT!' DIRECTIVE.
+- DO NOT USE INLINE STYLES.
+
 ### CSS Nesting
 
 Use CSS nesting e.g.
