@@ -1,3 +1,7 @@
+# HTML/CSS
+
+- Do not use inline styling.
+
 # JavaScript
 
 ## Identifier names (variables, functions etc.)
