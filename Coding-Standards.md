@@ -2,6 +2,8 @@
 
 ## Formatting
 
+### CSS Nesting
+
 Use CSS nesting e.g.
 
 ```css
