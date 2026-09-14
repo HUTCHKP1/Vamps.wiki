@@ -34,6 +34,8 @@ header h1 {
 
 - Do not use inline styling.
 
+- Do not leave empty rulesets.
+
 # JavaScript
 
 ## Identifier names (variables, functions etc.)
