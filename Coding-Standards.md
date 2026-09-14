@@ -21,8 +21,7 @@ header {
   font-family: monospace
 }
 
-header,
-h1 {
+header h1 {
   color: green
 }
 ```
