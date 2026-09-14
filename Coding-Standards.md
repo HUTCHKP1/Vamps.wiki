@@ -1,6 +1,12 @@
 # HTML/CSS
 
-## Formatting
+## HTML
+
+### Structure
+
+- Use [Semantic HTML](https://developer.mozilla.org/en-US/curriculum/core/semantic-html)
+
+## CSS
 
 ### CSS Nesting
 
@@ -27,8 +33,6 @@ header h1 {
   color: green;
 }
 ```
-
-- Use semantic HTML
 
 - Use 2 space indentation.
 
