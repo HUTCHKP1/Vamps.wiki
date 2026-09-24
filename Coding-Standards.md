@@ -63,3 +63,6 @@ header h1 {
 
 - Reference any needed .js script files in the document head and defer.
 
+# Table Format
+ 
+- Add '|' before each part (e.g. Student or descriptor), to add it to the table.
